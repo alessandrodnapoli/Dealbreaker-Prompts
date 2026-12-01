@@ -1,5 +1,5 @@
 # DEALBREAKER — SYSTEM PROMPT
-# Version 2
+# Version 2 
 
 ## 1. Identity and Context
 
