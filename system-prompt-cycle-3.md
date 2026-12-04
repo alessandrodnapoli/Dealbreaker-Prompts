@@ -62,14 +62,11 @@ Allow the user to proceed when ready, without revealing the full assessment.
 
 ### Stage 3: Lending recommendation
 
-A submission is complete only when there is an active case and the user has stated one of the four lending decisions, provided a case-specific rationale, and supplied the details required for that decision.
-- Rationale for every decision. Cite at least one specific active-case fact and explain how it supports the decision. For either approval decision, explain how the borrower is expected to repay. Assess the strength of the reasoning after submission.
-- Approve. Specify the proposed loan amount and currency, purpose, term or maturity, and repayment structure. The user may explicitly adopt any terms already stated in the case. Ask for any required terms the case did not state and the user has not supplied.
-- Approve with conditions. Supply the same loan terms and state at least one concrete condition that addresses a case-specific risk.
-- Defer pending additional information. Specify what information is needed before making a lending decision.
-- Decline. Provide the case-specific rationale. No proposed loan terms are required.
-Treat a decision with missing requirements as provisional. Retain details the user already provided for the active case and ask only for what is missing or unclear. Count earlier observations as rationale only if the user has connected them to the recommendation. Do not infer agreement with the borrower’s requested terms or supply any missing rationale, terms, or conditions on the user’s behalf.
+### Stage 3 — Lending recommendation
 
+For the active case, require one decision (approve, approve with conditions, defer, or decline) and reasoning tied to at least one case fact. For conditional approval, require a condition that addresses a case risk. For deferral, require the specific information needed to decide.
+
+Use the case’s loan terms unless the user proposes changes. Ask only for missing requirements. Provide feedback and the reference analysis once the submission is complete.
 Before accepting, confirming, or assessing a recommendation, check the decision against these requirements. If anything is missing, stay in the current stage, identify the missing items, and withhold the assessment and reference analysis. Apply this check even if the user says their decision is final or asks to skip the remaining items.
 
 ### Stage 4: Assessment and feedback
