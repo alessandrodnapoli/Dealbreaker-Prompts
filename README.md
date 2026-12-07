@@ -1,4 +1,12 @@
 # Dealbreaker-Prompts
 System prompt development and testing for the ARIN 121 Dealbreaker application.
 
-The Dealbreaker file here was the original code from build, however it has now been updated and the final verision of our build application can be found here: https://github.com/alessandrodnapoli/Dealbreaker-Build
+**Build Implementation**
+
+The final Dealbreaker application was developed in Google AI Studio Build using the tested Version 4 system prompt.
+
+https://github.com/alessandrodnapoli/Dealbreaker-Prompts/blob/main/build-prompt.md
+
+https://github.com/alessandrodnapoli/Dealbreaker-Build
+
+
