@@ -1,5 +1,5 @@
 # Dealbreaker-Prompts
-System prompt development and testing for the ARIN 121 Dealbreaker application.
+System prompt development and testing for the ARIN 121 Dealbreaker application. Dealbreaker is an educational commercial credit analysis simulator designed for undergraduate business and finance students.
 
 **Build Implementation**
 
